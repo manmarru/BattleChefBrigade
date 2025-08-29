@@ -1,0 +1,11 @@
+드래곤하트
+0	0
+4	4
+
+dragonShank
+1	1
+1	1
+
+dragonSteak
+1	0
+1	1

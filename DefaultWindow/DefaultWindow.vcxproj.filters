@@ -1,0 +1,526 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="00. MainGame">
+      <UniqueIdentifier>{8473f2d0-958e-4a8e-8e35-5cda81fea701}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj">
+      <UniqueIdentifier>{bf5f56f5-1c40-4447-9064-6ff7a6e3de81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\00. Player">
+      <UniqueIdentifier>{ff634392-fe40-4b17-a25a-a139a673d72e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\02. Monster">
+      <UniqueIdentifier>{f72d58f4-8fbe-498a-8580-0272db88b3d6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design">
+      <UniqueIdentifier>{a226b3ee-2020-4ae5-82c6-807672fd9253}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\00. AbstractFactory">
+      <UniqueIdentifier>{88e35c8f-e507-4ff1-bb4f-8ee3eea42be1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\01. CollisionMgr">
+      <UniqueIdentifier>{1483244f-95bb-42e5-a4eb-90592ce1a3a9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\02. ObjMgr">
+      <UniqueIdentifier>{40d66b68-a3b2-4191-b77c-908bd50ca7f7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\03. KeyMgr">
+      <UniqueIdentifier>{a485b82f-855c-48ee-b8bb-94805c35562c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\04. ScrolMgr">
+      <UniqueIdentifier>{81c4eecf-5437-4e38-ad77-a8d2980a9ada}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\06. LineMgr">
+      <UniqueIdentifier>{8cb08169-e4e0-4b88-b991-a6ab86930dc7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\06. LineMgr\LIne">
+      <UniqueIdentifier>{5de63c9b-aec4-4d56-8b11-9c731ad01132}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\06. LineMgr\LIne\HorLine">
+      <UniqueIdentifier>{cec6f7dd-7b35-4122-9a39-3fe8c782a221}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\06. LineMgr\LIne\VirLine">
+      <UniqueIdentifier>{eac12a26-29bf-43c5-a97a-34344091345a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Stage">
+      <UniqueIdentifier>{0e2ae585-829b-4596-acfd-c4134fbd6d00}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\05. BmpMgr">
+      <UniqueIdentifier>{23613565-4845-4b07-a068-cb121639ce70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\05. BmpMgr\00. MyBmp">
+      <UniqueIdentifier>{ebf36465-714e-4302-a703-9ec3358b0bf6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Stage\Tutorial">
+      <UniqueIdentifier>{d309ec9b-48ce-45f5-a082-6a00fd61fdc3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\07. SceneMgr">
+      <UniqueIdentifier>{c9abce1d-e427-435f-b8ac-1ad8c2add5c8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Stage\Title">
+      <UniqueIdentifier>{4df202ff-6290-46d4-8ff5-a8db174d74da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Stage\Cooking">
+      <UniqueIdentifier>{786bbd00-6de3-4130-b81c-fd047dce6dc8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food">
+      <UniqueIdentifier>{18ca34a3-11cb-4f5e-a625-c4031cc4983b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\01. Attack">
+      <UniqueIdentifier>{82ca45df-bb73-419d-93f8-77156f36a4cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\08. UIMgr">
+      <UniqueIdentifier>{acffe780-3958-4b49-9cd0-2afe61b7f1af}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\09. SoundMgr">
+      <UniqueIdentifier>{d8b2688e-0f69-4b28-99cd-88da59e0de58}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\DragonHeart">
+      <UniqueIdentifier>{8dea8da3-9dc3-48c0-962c-30b44733958f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\DragonShank">
+      <UniqueIdentifier>{5bd9e876-a5c3-49e4-897b-f6fdc9a5663d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\DragonSteak">
+      <UniqueIdentifier>{dc8df79b-5dd2-486f-a694-867e36908d52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\ChickenBreast">
+      <UniqueIdentifier>{329921a8-e532-47fa-9087-6429d3f20692}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\ChickenEgg">
+      <UniqueIdentifier>{0f57209c-5a7b-40e8-b7f0-aa34af3789dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\Berry">
+      <UniqueIdentifier>{60056efd-748b-4480-a53e-dc9a0502124f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Stage\Forest">
+      <UniqueIdentifier>{6f8370ac-aa88-4a54-baf4-b8e632cc5369}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\10. Phisics">
+      <UniqueIdentifier>{739e36c3-33e7-4603-912a-28e98c4b1e38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\BullRibs">
+      <UniqueIdentifier>{7fdf311a-85a1-477d-b842-de929374a102}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\BullSteak">
+      <UniqueIdentifier>{47b74f8a-b04c-416a-8b7b-48b68c04088a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\PlantStomach">
+      <UniqueIdentifier>{d82cf20d-566a-4b41-a611-3e481bd28c6b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\PlantWing">
+      <UniqueIdentifier>{fb79eb6f-ff85-44ee-a65d-8c584e50c9ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\02. Monster\Plantbug">
+      <UniqueIdentifier>{e1fb131e-7263-4666-bbb7-04f0ce4766a0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\02. Monster\Armadillo">
+      <UniqueIdentifier>{c313e221-18f9-4df3-bf32-4de953011641}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\02. Monster\bauren">
+      <UniqueIdentifier>{2fef52bb-4ee3-401f-89f6-f1fa47e0f01a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\02. Monster\BerryBush">
+      <UniqueIdentifier>{996176fb-6edc-4954-bd51-30eca929fa8d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\02. Monster\Cheepchi">
+      <UniqueIdentifier>{67f4a161-25ea-4529-8f70-04f186d52ed3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\02. Monster\Dragon">
+      <UniqueIdentifier>{a6e36590-e7d2-4550-8081-1e3ad6f39c20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\ArmadilloHeart">
+      <UniqueIdentifier>{512e6803-0d21-4165-898d-f84edc5fc7a8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\ArmadilloLiver">
+      <UniqueIdentifier>{d8a19609-2592-4338-8aa7-48fea4d834ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01. Obj\03. Food\ArmadilloRibs">
+      <UniqueIdentifier>{af1bac52-e352-496b-b4ef-f0772d5042b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Stage\BrigadeTown">
+      <UniqueIdentifier>{93403da4-f51c-42d1-818e-9a9b254fbe3c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="02. Design\11. EffectMgr">
+      <UniqueIdentifier>{ac126cb3-fbb1-4801-9478-05f3b193868b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Stage\DuelIntro">
+      <UniqueIdentifier>{ce0bb649-fc45-4376-9ddd-c5afbf410355}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Stage\DuellOutro">
+      <UniqueIdentifier>{b2064f55-9fc4-4f7d-b909-8b83b138fa65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="03. Stage\Result">
+      <UniqueIdentifier>{d6329782-1052-4064-b9c3-07052378585e}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="DefaultWindow.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="MainGame.h">
+      <Filter>00. MainGame</Filter>
+    </ClInclude>
+    <ClInclude Include="Define.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+    <ClInclude Include="Obj.h">
+      <Filter>01. Obj</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>01. Obj\00. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Monster.h">
+      <Filter>01. Obj\02. Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="AbstractFactory.h">
+      <Filter>02. Design\00. AbstractFactory</Filter>
+    </ClInclude>
+    <ClInclude Include="CollisionMgr.h">
+      <Filter>02. Design\01. CollisionMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjMgr.h">
+      <Filter>02. Design\02. ObjMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Stage.h">
+      <Filter>03. Stage</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyMgr.h">
+      <Filter>02. Design\03. KeyMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="LineMgr.h">
+      <Filter>02. Design\06. LineMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Line.h">
+      <Filter>02. Design\06. LineMgr\LIne</Filter>
+    </ClInclude>
+    <ClInclude Include="HorLine.h">
+      <Filter>02. Design\06. LineMgr\LIne\HorLine</Filter>
+    </ClInclude>
+    <ClInclude Include="VirLine.h">
+      <Filter>02. Design\06. LineMgr\LIne\VirLine</Filter>
+    </ClInclude>
+    <ClInclude Include="ScrollMgr.h">
+      <Filter>02. Design\04. ScrolMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="BmpMgr.h">
+      <Filter>02. Design\05. BmpMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="MyBmp.h">
+      <Filter>02. Design\05. BmpMgr\00. MyBmp</Filter>
+    </ClInclude>
+    <ClInclude Include="Tutorial.h">
+      <Filter>03. Stage\Tutorial</Filter>
+    </ClInclude>
+    <ClInclude Include="Title.h">
+      <Filter>03. Stage\Title</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneMgr.h">
+      <Filter>02. Design\07. SceneMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Bauren.h">
+      <Filter>01. Obj\02. Monster\bauren</Filter>
+    </ClInclude>
+    <ClInclude Include="Dragon.h">
+      <Filter>01. Obj\02. Monster\Dragon</Filter>
+    </ClInclude>
+    <ClInclude Include="Plantbug.h">
+      <Filter>01. Obj\02. Monster\Plantbug</Filter>
+    </ClInclude>
+    <ClInclude Include="Armadillo.h">
+      <Filter>01. Obj\02. Monster\Armadillo</Filter>
+    </ClInclude>
+    <ClInclude Include="Attack.h">
+      <Filter>01. Obj\01. Attack</Filter>
+    </ClInclude>
+    <ClInclude Include="Food.h">
+      <Filter>01. Obj\03. Food</Filter>
+    </ClInclude>
+    <ClInclude Include="Cooking.h">
+      <Filter>03. Stage\Cooking</Filter>
+    </ClInclude>
+    <ClInclude Include="UIMgr.h">
+      <Filter>02. Design\08. UIMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="DragonHeart.h">
+      <Filter>01. Obj\03. Food\DragonHeart</Filter>
+    </ClInclude>
+    <ClInclude Include="DragonShank.h">
+      <Filter>01. Obj\03. Food\DragonShank</Filter>
+    </ClInclude>
+    <ClInclude Include="DragonSteak.h">
+      <Filter>01. Obj\03. Food\DragonSteak</Filter>
+    </ClInclude>
+    <ClInclude Include="Gem.h">
+      <Filter>03. Stage\Cooking</Filter>
+    </ClInclude>
+    <ClInclude Include="Cheepchi.h">
+      <Filter>01. Obj\02. Monster\Cheepchi</Filter>
+    </ClInclude>
+    <ClInclude Include="ChickenBreast.h">
+      <Filter>01. Obj\03. Food\ChickenBreast</Filter>
+    </ClInclude>
+    <ClInclude Include="ChickenEgg.h">
+      <Filter>01. Obj\03. Food\ChickenEgg</Filter>
+    </ClInclude>
+    <ClInclude Include="Berry.h">
+      <Filter>01. Obj\03. Food\Berry</Filter>
+    </ClInclude>
+    <ClInclude Include="BerryBush.h">
+      <Filter>01. Obj\02. Monster\BerryBush</Filter>
+    </ClInclude>
+    <ClInclude Include="Forest.h">
+      <Filter>03. Stage\Forest</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundMgr.h">
+      <Filter>02. Design\09. SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Phisics.h">
+      <Filter>02. Design\10. Phisics</Filter>
+    </ClInclude>
+    <ClInclude Include="BullRibs.h">
+      <Filter>01. Obj\03. Food\BullRibs</Filter>
+    </ClInclude>
+    <ClInclude Include="BullSteak.h">
+      <Filter>01. Obj\03. Food\BullSteak</Filter>
+    </ClInclude>
+    <ClInclude Include="PlantWing.h">
+      <Filter>01. Obj\03. Food\PlantWing</Filter>
+    </ClInclude>
+    <ClInclude Include="PlantStomach.h">
+      <Filter>01. Obj\03. Food\PlantStomach</Filter>
+    </ClInclude>
+    <ClInclude Include="ArmadilloHeart.h">
+      <Filter>01. Obj\03. Food\ArmadilloHeart</Filter>
+    </ClInclude>
+    <ClInclude Include="ArmadilloLiver.h">
+      <Filter>01. Obj\03. Food\ArmadilloLiver</Filter>
+    </ClInclude>
+    <ClInclude Include="ArmadilloRibs.h">
+      <Filter>01. Obj\03. Food\ArmadilloRibs</Filter>
+    </ClInclude>
+    <ClInclude Include="BrigadeTown.h">
+      <Filter>03. Stage\BrigadeTown</Filter>
+    </ClInclude>
+    <ClInclude Include="TownPlayer.h">
+      <Filter>01. Obj\00. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="EffectMgr.h">
+      <Filter>02. Design\11. EffectMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect.h">
+      <Filter>02. Design\11. EffectMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CookingMina.h">
+      <Filter>01. Obj\00. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="DuellIntro.h">
+      <Filter>03. Stage\DuelIntro</Filter>
+    </ClInclude>
+    <ClInclude Include="DuellOutro.h">
+      <Filter>03. Stage\DuellOutro</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="DefaultWindow.cpp">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="MainGame.cpp">
+      <Filter>00. MainGame</Filter>
+    </ClCompile>
+    <ClCompile Include="Obj.cpp">
+      <Filter>01. Obj</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>01. Obj\00. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Monster.cpp">
+      <Filter>01. Obj\02. Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="CollisionMgr.cpp">
+      <Filter>02. Design\01. CollisionMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjMgr.cpp">
+      <Filter>02. Design\02. ObjMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Stage.cpp">
+      <Filter>03. Stage</Filter>
+    </ClCompile>
+    <ClCompile Include="KeyMgr.cpp">
+      <Filter>02. Design\03. KeyMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="LineMgr.cpp">
+      <Filter>02. Design\06. LineMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Line.cpp">
+      <Filter>02. Design\06. LineMgr\LIne</Filter>
+    </ClCompile>
+    <ClCompile Include="HorLine.cpp">
+      <Filter>02. Design\06. LineMgr\LIne\HorLine</Filter>
+    </ClCompile>
+    <ClCompile Include="VirLine.cpp">
+      <Filter>02. Design\06. LineMgr\LIne\VirLine</Filter>
+    </ClCompile>
+    <ClCompile Include="ScrollMgr.cpp">
+      <Filter>02. Design\04. ScrolMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="BmpMgr.cpp">
+      <Filter>02. Design\05. BmpMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="MyBmp.cpp">
+      <Filter>02. Design\05. BmpMgr\00. MyBmp</Filter>
+    </ClCompile>
+    <ClCompile Include="Tutorial.cpp">
+      <Filter>03. Stage\Tutorial</Filter>
+    </ClCompile>
+    <ClCompile Include="Title.cpp">
+      <Filter>03. Stage\Title</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneMgr.cpp">
+      <Filter>02. Design\07. SceneMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Bauren.cpp">
+      <Filter>01. Obj\02. Monster\bauren</Filter>
+    </ClCompile>
+    <ClCompile Include="Dragon.cpp">
+      <Filter>01. Obj\02. Monster\Dragon</Filter>
+    </ClCompile>
+    <ClCompile Include="Plantbug.cpp">
+      <Filter>01. Obj\02. Monster\Plantbug</Filter>
+    </ClCompile>
+    <ClCompile Include="Armadillo.cpp">
+      <Filter>01. Obj\02. Monster\Armadillo</Filter>
+    </ClCompile>
+    <ClCompile Include="Attack.cpp">
+      <Filter>01. Obj\01. Attack</Filter>
+    </ClCompile>
+    <ClCompile Include="Food.cpp">
+      <Filter>01. Obj\03. Food</Filter>
+    </ClCompile>
+    <ClCompile Include="Cooking.cpp">
+      <Filter>03. Stage\Cooking</Filter>
+    </ClCompile>
+    <ClCompile Include="UIMgr.cpp">
+      <Filter>02. Design\08. UIMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="DragonHeart.cpp">
+      <Filter>01. Obj\03. Food\DragonHeart</Filter>
+    </ClCompile>
+    <ClCompile Include="DragonShank.cpp">
+      <Filter>01. Obj\03. Food\DragonShank</Filter>
+    </ClCompile>
+    <ClCompile Include="DragonSteak.cpp">
+      <Filter>01. Obj\03. Food\DragonSteak</Filter>
+    </ClCompile>
+    <ClCompile Include="Gem.cpp">
+      <Filter>03. Stage\Cooking</Filter>
+    </ClCompile>
+    <ClCompile Include="Cheepchi.cpp">
+      <Filter>01. Obj\02. Monster\Cheepchi</Filter>
+    </ClCompile>
+    <ClCompile Include="ChickenBreast.cpp">
+      <Filter>01. Obj\03. Food\ChickenBreast</Filter>
+    </ClCompile>
+    <ClCompile Include="ChickenEgg.cpp">
+      <Filter>01. Obj\03. Food\ChickenEgg</Filter>
+    </ClCompile>
+    <ClCompile Include="Berry.cpp">
+      <Filter>01. Obj\03. Food\Berry</Filter>
+    </ClCompile>
+    <ClCompile Include="BerryBush.cpp">
+      <Filter>01. Obj\02. Monster\BerryBush</Filter>
+    </ClCompile>
+    <ClCompile Include="Forest.cpp">
+      <Filter>03. Stage\Forest</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundMgr.cpp">
+      <Filter>02. Design\09. SoundMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Phisics.cpp">
+      <Filter>02. Design\10. Phisics</Filter>
+    </ClCompile>
+    <ClCompile Include="BullRibs.cpp">
+      <Filter>01. Obj\03. Food\BullRibs</Filter>
+    </ClCompile>
+    <ClCompile Include="BullSteak.cpp">
+      <Filter>01. Obj\03. Food\BullSteak</Filter>
+    </ClCompile>
+    <ClCompile Include="PlantWing.cpp">
+      <Filter>01. Obj\03. Food\PlantWing</Filter>
+    </ClCompile>
+    <ClCompile Include="PlantStomach.cpp">
+      <Filter>01. Obj\03. Food\PlantStomach</Filter>
+    </ClCompile>
+    <ClCompile Include="ArmadilloHeart.cpp">
+      <Filter>01. Obj\03. Food\ArmadilloHeart</Filter>
+    </ClCompile>
+    <ClCompile Include="ArmadilloLiver.cpp">
+      <Filter>01. Obj\03. Food\ArmadilloLiver</Filter>
+    </ClCompile>
+    <ClCompile Include="ArmadilloRibs.cpp">
+      <Filter>01. Obj\03. Food\ArmadilloRibs</Filter>
+    </ClCompile>
+    <ClCompile Include="BrigadeTown.cpp">
+      <Filter>03. Stage\BrigadeTown</Filter>
+    </ClCompile>
+    <ClCompile Include="TownPlayer.cpp">
+      <Filter>01. Obj\00. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="EffectMgr.cpp">
+      <Filter>02. Design\11. EffectMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect.cpp">
+      <Filter>02. Design\11. EffectMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CookingMina.cpp">
+      <Filter>01. Obj\00. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="DuellIntro.cpp">
+      <Filter>03. Stage\DuelIntro</Filter>
+    </ClCompile>
+    <ClCompile Include="DuellOutro.cpp">
+      <Filter>03. Stage\DuellOutro</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="DefaultWindow.rc">
+      <Filter>리소스 파일</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+    <Image Include="DefaultWindow.ico">
+      <Filter>리소스 파일</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
